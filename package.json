@@ -1,0 +1,27 @@
+{
+  "name": "pitchlite",
+  "version": "2.0.0",
+  "description": "PS-205: PitchLite - AI-Powered One-Minute Pitch Builder and Pitch Coach",
+  "main": "server/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "keywords": [
+    "pitch",
+    "pitch-builder",
+    "ai-pitch-coach",
+    "hackathon",
+    "ps-205",
+    "express",
+    "javascript"
+  ],
+  "author": "PitchLite Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
